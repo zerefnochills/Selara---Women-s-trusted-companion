@@ -1,0 +1,14 @@
+/* Basic global styles without Tailwind CLI */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background-color: #f5edf9; /* sireenSoft */
+  color: #111827;
+}
